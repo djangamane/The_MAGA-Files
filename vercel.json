@@ -5,5 +5,10 @@
   "installCommand": "npm install --prefer-offline --no-audit --no-fund --omit=optional --legacy-peer-deps",
   "env": {
     "NODE_VERSION": "20"
+  },
+  "functions": {
+    "api/analyze.ts": {
+      "maxDuration": 300
+    }
   }
 }
